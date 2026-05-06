@@ -1,0 +1,110 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Alice Johnson",
+      "email": "alice@example.com",
+      "class": "10th Grade",
+      "department": "Science",
+      "classTeacher": "Mr. Smith",
+      "subjectTeacher": "Ms. Davis"
+    },
+    {
+      "id": 2,
+      "name": "Bob Williams",
+      "email": "bob@example.com",
+      "class": "10th Grade",
+      "department": "Science",
+      "classTeacher": "Mr. Smith",
+      "subjectTeacher": "Ms. Davis"
+    },
+    {
+      "id": 3,
+      "name": "Charlie Brown",
+      "email": "charlie@example.com",
+      "class": "11th Grade",
+      "department": "Commerce",
+      "classTeacher": "Mrs. Taylor",
+      "subjectTeacher": "Mr. Wilson"
+    }
+  ],
+  "attendance": [
+    {
+      "id": 1,
+      "studentId": 1,
+      "date": "2023-10-25",
+      "time": "09:00",
+      "status": "Present",
+      "subject": "Math"
+    },
+    {
+      "id": 2,
+      "studentId": 2,
+      "date": "2023-10-25",
+      "time": "09:00",
+      "status": "Absent",
+      "subject": "Math"
+    },
+    {
+      "id": 3,
+      "studentId": 1,
+      "date": "2023-10-26",
+      "time": "09:00",
+      "status": "Present",
+      "subject": "Math"
+    },
+    {
+      "id": "eb74b496-ee40-4ff5-9f10-cb08059c528c",
+      "studentId": 1,
+      "date": "2026-05-05",
+      "time": "23:24",
+      "subject": "English",
+      "status": "Absent"
+    },
+    {
+      "id": "d0c8ae54-2fd6-44b5-8d4d-714eae956502",
+      "studentId": 2,
+      "date": "2026-05-05",
+      "time": "23:24",
+      "subject": "English",
+      "status": "Absent"
+    },
+    {
+      "id": "1c62c5a5-0e63-4d7d-8593-641c1ce9cdd8",
+      "studentId": 3,
+      "date": "2026-05-05",
+      "time": "23:24",
+      "subject": "English",
+      "status": "Absent"
+    }
+  ],
+  "sessions": [
+    {
+      "name": "Vedant Chattiyatil",
+      "department": "Engineering IT/CS",
+      "email": "vedantchattiyatil@gmail.com",
+      "loginTime": "11:22 PM",
+      "logoutTime": "11:23 PM",
+      "date": "5/5/2026",
+      "id": 1
+    },
+    {
+      "name": "Mr. Smith",
+      "department": "General",
+      "email": "teacher@school.edu",
+      "loginTime": "01:49 PM",
+      "logoutTime": "01:49 PM",
+      "date": "5/6/2026",
+      "id": 2
+    },
+    {
+      "name": "Mr. Smith",
+      "department": "General",
+      "email": "teacher@school.edu",
+      "loginTime": "01:54 PM",
+      "logoutTime": "01:54 PM",
+      "date": "5/6/2026",
+      "id": 3
+    }
+  ]
+}
