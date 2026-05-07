@@ -290,6 +290,7 @@ function App() {
       absentees.forEach(async absentee => {
         const student = students.find(s => String(s.id) === String(absentee.studentId));
         if (student && student.email) {
+          let msg = '';
           try {
             await axios.post(`${OTP_API_URL}/api/send-absence-email`, {
               studentName: student.name,
@@ -297,17 +298,20 @@ function App() {
               date: absentee.date,
               time: absentee.time
             });
-            const msg = `Email sent to ${student.name} (${student.email}) for absence on ${absentee.date}.`;
+            msg = `Email sent to ${student.name} (${student.email}) for absence on ${absentee.date}.`;
             setNotifications(prev => [...prev, msg]);
           } catch (err) {
-            const msg = `Could not send email to ${student.name}. Make sure SMTP is configured.`;
+            console.error('Failed to send absence email:', err);
+            msg = `Could not send email to ${student.name}. Make sure SMTP is configured.`;
             setNotifications(prev => [...prev, msg]);
           }
 
           // Remove notification after 5 seconds
-          setTimeout(() => {
-            setNotifications(prev => prev.filter(n => n !== msg));
-          }, 5000);
+          if (msg) {
+            setTimeout(() => {
+              setNotifications(prev => prev.filter(n => n !== msg));
+            }, 5000);
+          }
         }
       });
     }
